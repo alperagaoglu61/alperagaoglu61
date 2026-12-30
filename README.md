@@ -1,23 +1,30 @@
-## Hi there 👋
+<a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en"><img src="assets/banner.webp" width="100%" alt="Alper Ağaoğlu, Full-Stack Software Developer. Web, Windows, Android"></a>
 
-# 💫 About Me:
-https://alper-agaoglu.alperagaoglu61-5.workers.dev/tr
+Hi, I'm Alper. I'm a Management Information Systems (MIS) graduate. I combine business analysis with software development to build websites, Windows programs, Android apps and games.
 
+<p align="center">
+  <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en"><img src="assets/site.webp" height="36" alt="Visit my site"></a>
+  <a href="https://www.linkedin.com/in/alper-agaoglu"><img src="assets/linkedin.webp" height="36" alt="LinkedIn"></a>
+  <a href="mailto:alperagaoglu61.5@gmail.com"><img src="assets/email.webp" height="36" alt="Email me"></a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/alperagaoglu61) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:alper_agaoglu_61@hotmail.com) 
+## My projects
 
-# 💻 Tech Stack:
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=alperagaoglu61&theme=dark&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=alperagaoglu61&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=alperagaoglu61&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+<p align="center">
+  <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en"><img src="assets/portfolio.webp" width="49%" alt="My Portfolio: a 3D tunnel of light that you scroll through"></a>
+  <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#satranc"><img src="assets/satranc.webp" width="49%" alt="Satranç: chess on a 3D board, against the computer or online"></a>
+  <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#qr-menu"><img src="assets/qr-menu.webp" width="49%" alt="QR Menü: a digital menu for cafés and restaurants"></a>
+  <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#uygulama-magazasi-script"><img src="assets/uygulama-magazasi.webp" width="49%" alt="Uygulama Mağazası: 20 popular Windows programs in one window"></a>
+  <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#medya-donustur-script"><img src="assets/medya-indir.webp" width="49%" alt="Medya İndir: saves videos as MP4 and music as MP3 from a link"></a>
+  <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#optimizasyon-script"><img src="assets/windows-optimizasyon.webp" width="49%" alt="Windows Optimizasyon: cleans, speeds up and simplifies Windows"></a>
+</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=alperagaoglu61&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+More: [Ağaoğlu Ts Auto](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#agaoglu-ts-auto) (car dealer website), [Notlarım](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#notlarim) (sticky notes for Windows), [Sudoku](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#sudoku), [Blok Bam!](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#blok-bam) (block puzzle), [XOX](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#xox) (tic-tac-toe), [Zar Atma](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#zar-uygulamasi) (3D dice)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
+You can find demo videos, live versions and downloads [on my site](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#projects).
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Technologies I use
+
+- **Web:** TypeScript, JavaScript, Next.js, React, Tailwind CSS, Three.js
+- **Windows:** C#, .NET, WPF, PowerShell
+- **Android:** Kotlin, Jetpack Compose
