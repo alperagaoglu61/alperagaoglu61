@@ -14,7 +14,7 @@ Hi, I'm Alper. I'm a Management Information Systems (MIS) graduate. I combine bu
   <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en"><img src="assets/portfolio.webp" width="49%" alt="My Portfolio: a 3D tunnel of light that you scroll through"></a>
   <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#satranc"><img src="assets/satranc.webp" width="49%" alt="Satranç: chess on a 3D board, against the computer or online"></a>
   <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#qr-menu"><img src="assets/qr-menu.webp" width="49%" alt="QR Menü: a digital menu for cafés and restaurants"></a>
-  <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#uygulama-magazasi-script"><img src="assets/uygulama-magazasi.webp" width="49%" alt="Uygulama Mağazası: 20 popular Windows programs in one window"></a>
+  <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#uygulama-magazasi-script"><img src="assets/uygulama-magazasi.webp" width="49%" alt="Uygulama Mağazası: 28 popular Windows programs in one window"></a>
   <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#medya-donustur-script"><img src="assets/medya-indir.webp" width="49%" alt="Medya İndir: saves videos as MP4 and music as MP3 from a link"></a>
   <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#optimizasyon-script"><img src="assets/windows-optimizasyon.webp" width="49%" alt="Windows Optimizasyon: cleans, speeds up and simplifies Windows"></a>
 </p>
