@@ -19,7 +19,7 @@ Hi, I'm Alper. I'm a Management Information Systems (MIS) graduate. I combine bu
   <a href="https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#optimizasyon-script"><img src="assets/windows-optimizasyon.webp" width="49%" alt="Windows Optimizasyon: cleans, speeds up and simplifies Windows"></a>
 </p>
 
-More: [Ağaoğlu Ts Auto](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#agaoglu-ts-auto) (car dealer website), [Notlarım](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#notlarim) (sticky notes for Windows), [Sudoku](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#sudoku), [Blok Bam!](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#blok-bam) (block puzzle), [XOX](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#xox) (tic-tac-toe), [Zar Atma](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#zar-uygulamasi) (3D dice)
+More: [Ağaoğlu Ts Auto](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#agaoglu-ts-auto) (car dealer website), [Notlarım](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#notlarim) (sticky notes for Windows), [Sudoku](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#sudoku), [BlokBam](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#blok-bam) (block puzzle), [XOX](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#xox) (tic-tac-toe), [Zar Atma](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#zar-uygulamasi) (3D dice)
 
 You can find demo videos, live versions and downloads [on my site](https://alper-agaoglu.alperagaoglu61-5.workers.dev/en#projects).
 
