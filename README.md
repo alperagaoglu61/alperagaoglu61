@@ -1,4 +1,4 @@
-<a href="https://alperagaoglu.com/en"><img src="assets/banner.webp" width="100%" alt="Alper Ağaoğlu, Full-Stack Software Developer. Web, Windows, Android"></a>
+<a href="https://alperagaoglu.com/en"><img src="assets/banner.webp" width="100%" alt="Alper Ağaoğlu, Software Developer. Web, Windows, Android"></a>
 
 Hi, I'm Alper. I'm a Management Information Systems (MIS) graduate. I combine business analysis with software development to build websites, Windows programs, Android apps and games.
 
